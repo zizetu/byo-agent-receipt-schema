@@ -1,0 +1,13 @@
+{
+  "schema": "ticalasi.byo-receipt.v1",
+  "mission_id": "msm_demo_001",
+  "agent_id": "reference-verifier",
+  "created_utc": "2026-12-30T00:00:00Z",
+  "payload": {
+    "metric": "synthetic_conformal_coverage",
+    "alpha": 0.1,
+    "value": 0.91,
+    "synthetic": true
+  },
+  "payload_sha256": "19a20bdb4381506905f7806dba756447d4b044c238c2ccbffaa87c349ea34d0f"
+}
